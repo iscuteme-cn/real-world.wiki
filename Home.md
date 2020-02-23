@@ -1,6 +1,7 @@
 Welcome to the real-world wiki!
 
 # 账号信息，请点击下面链接查看
+[https://github.com/iscuteme-cn/real-world/wiki/%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF](https://github.com/iscuteme-cn/real-world/wiki/%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF)
 
 # 关于这里，我是打算这么用的：
 1. 任何情况都不要提及本人信息，包括发issue的时候，为什么？相信你懂的。
